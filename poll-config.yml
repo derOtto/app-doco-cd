@@ -7,9 +7,6 @@
 - url: https://github.com/derOtto/app-monitoring.git
   reference: main
   interval: 0
-- url: https://github.com/derOtto/app-nextcloud-aio.git
-  reference: main
-  interval: 0
 - url: https://github.com/derOtto/app-synapse.git
   reference: main
   interval: 0
